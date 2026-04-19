@@ -2,6 +2,7 @@
   "name": "video-prompt-maker",
   "version": "1.0.0",
   "description": "AI-powered short video production prompt generator",
+  "license": "MIT",
   "main": "server.js",
   "bin": {
     "video-prompt": "./cli.js"
